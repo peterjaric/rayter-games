@@ -655,3 +655,9 @@ game 2026-12-25 16:30
 Elon 13
 Jonatan 9
 Peter 31
+
+game 2026-12-25 17:00
+Elon 38
+Jonatan 28
+Peter 28
+Jessica 17
