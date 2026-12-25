@@ -651,3 +651,7 @@ Elon 17
 Jonatan 15
 Peter 33
 
+game 2026-12-25 16:30
+Elon 13
+Jonatan 9
+Peter 31
