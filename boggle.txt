@@ -661,3 +661,10 @@ Elon 38
 Jonatan 28
 Peter 28
 Jessica 17
+
+game 2026-12-26 21:06
+Elon 0
+Jonatan 30
+Peter 21
+Jessica 8
+Hugo 4
