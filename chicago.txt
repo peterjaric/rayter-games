@@ -559,3 +559,8 @@ game 2026-12-26 15:53
 Elon 40
 Peter 25
 Jonatan 61
+
+game 2026-12-26 18:00
+Elon 46
+Peter 71
+Jonatan 39
