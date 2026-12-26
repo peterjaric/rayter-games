@@ -668,3 +668,9 @@ Jonatan 30
 Peter 21
 Jessica 8
 Hugo 4
+
+game 2026-12-26 21:40
+Jonatan 18
+Peter 38
+Jessica 6
+Hugo 11
